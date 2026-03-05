@@ -1,0 +1,14 @@
+{
+	"name": "youthtripregistration/app",
+	"description": "Youth camp and trip registration app for Nextcloud",
+	"type": "project",
+	"license": "AGPL-3.0-or-later",
+	"require": {
+		"php": ">=8.2"
+	},
+	"autoload": {
+		"psr-4": {
+			"OCA\\YouthTripRegistration\\": "lib/"
+		}
+	}
+}
